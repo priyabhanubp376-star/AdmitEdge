@@ -63,7 +63,7 @@ Columns:
 
 ### Dashboard Preview
 
-![AdmitEdge Dashboard](powerbi/dashboard.png)
+![AdmitEdge Power BI Dashboard](powerbi/Dashboard.png)
 
 ## 8. Project Scope & Limitations
 This version uses JoSAA 2025 Round 5 data only. It does not yet represent multi-year admission trends.
